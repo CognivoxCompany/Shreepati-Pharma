@@ -1,0 +1,35 @@
+# Signing keys and secrets - never commit
+/signing/
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+.env
+.env.*
+!.env.example
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+build/
+
+# Android
+.gradle/
+local.properties
+*.apk
+*.aab
+
+# Node
+node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
